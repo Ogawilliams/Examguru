@@ -1,0 +1,4 @@
+.caosce-results .session-table { width:100%; min-width:680px; }
+.caosce-results .session-table th,.caosce-results .session-table td { padding:16px 14px; min-width:0; text-align:left; }
+.caosce-results .session-table td:nth-child(2),.caosce-results .session-table td:nth-child(3) { min-width:150px; overflow-wrap:anywhere; }
+.caosce-results .session-table td:nth-child(4),.caosce-results .session-table td:nth-child(5),.caosce-results .session-table td:nth-child(6) { white-space:nowrap; }

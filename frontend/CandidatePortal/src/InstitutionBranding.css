@@ -1,0 +1,17 @@
+.institution-brand-strip { display:flex; align-items:center; gap:12px; padding:12px 24px; background:white; border-bottom:3px solid; position:sticky; top:0; z-index:60; color:#17324d; height:70px; box-sizing:border-box; }
+.institution-brand-strip > div { flex:1; min-width:0; }
+.institution-brand-strip strong { display:block; font:600 17px/1.4 system-ui,sans-serif; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.institution-brand-strip span:not(.institution-brand-mark) { display:block; font:13px/1.5 system-ui,sans-serif; color:#52667a; }
+.institution-brand-mark { display:grid; place-items:center; width:42px; height:42px; border-radius:10px; color:white; flex-shrink:0; font-weight:700; }
+.institution-brand-strip small { color:#52667a; font:13px system-ui,sans-serif; }
+body:has(.institution-brand-strip) .admin-sidebar { top:70px; height:calc(100vh - 70px); }
+.branding-settings { padding:24px; max-width:900px; }
+.branding-settings form { display:grid; gap:18px; }
+.branding-settings label { display:grid; gap:6px; font-weight:600; }
+.branding-settings input { width:100%; box-sizing:border-box; border:1px solid #bdcddd; padding:11px; border-radius:8px; font:inherit; }
+.branding-settings input[type=color] { width:90px; height:45px; padding:4px; }
+.branding-settings .branding-preview { border:1px solid #d6e0e9; border-left:5px solid; padding:20px; border-radius:10px; background:#f8fafc; overflow-wrap:anywhere; }
+@media(max-width:600px) { .institution-brand-strip { padding:10px 12px; } .institution-brand-strip small { display:none; } .branding-settings { padding:16px; } }
+
+.institution-brand-logo { width:48px; height:48px; object-fit:contain; flex-shrink:0; background:white; border-radius:6px; }
+.branding-logo-preview { display:block; width:110px; height:110px; object-fit:contain; background:white; border:1px solid #d6e0e9; border-radius:8px; padding:8px; margin:12px 0; }

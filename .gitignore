@@ -1,0 +1,33 @@
+**/bin/
+**/obj/
+**/node_modules/
+**/dist/
+**/dist-ssr/
+ExamGuru-LoadTest-Runner/
+tools/ExamGuru.LoadTest.zip
+build-review/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+.env
+.env.*
+!.env.example
+**/secrets.json
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+.DS_Store
+Thumbs.db
+*.log
+
+# Local backups
+*.bak
+
+
+# Local backups
+*.bak
+# Local development branding data
+backend/ExamGuru.Api/App_Data/branding.Development.json
+

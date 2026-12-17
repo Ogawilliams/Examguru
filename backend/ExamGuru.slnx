@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="ExamGuru.Api/ExamGuru.Api.csproj" />
+  <Project Path="ExamGuru.Application/ExamGuru.Application.csproj" />
+  <Project Path="ExamGuru.Domain/ExamGuru.Domain.csproj" />
+  <Project Path="ExamGuru.Infrastructure/ExamGuru.Infrastructure.csproj" />
+  <Project Path="ExamGuru.Tests/ExamGuru.Tests.csproj" />
+</Solution>

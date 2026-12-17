@@ -1,0 +1,36 @@
+services:
+  database:
+    image: postgres:16
+    container_name: examguru-database
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: examguru
+      POSTGRES_USER: examguru_admin
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    volumes:
+      - examguru_database:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U examguru_admin -d examguru"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+  api:
+    build:
+      context: ..
+      dockerfile: backend/ExamGuru.Api/Dockerfile
+    container_name: examguru-api
+    restart: unless-stopped
+    depends_on:
+      database:
+        condition: service_healthy
+    environment:
+      ASPNETCORE_URLS: http://+:8080
+      ConnectionStrings__DefaultConnection: Host=database;Port=5432;Database=examguru;Username=examguru_admin;Password=${POSTGRES_PASSWORD}
+      Jwt__Issuer: ExamGuru
+      Jwt__Audience: ExamGuruClients
+      Jwt__SigningKey: ${JWT_SIGNING_KEY}
+      Admin__InitialPassword: ${ADMIN_INITIAL_PASSWORD}
+    ports:
+      - "8080:8080"
+volumes:
+  examguru_database:

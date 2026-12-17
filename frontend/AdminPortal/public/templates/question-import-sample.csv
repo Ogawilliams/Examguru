@@ -1,0 +1,3 @@
+Subject Code,Topic Code,Question Text,Question Type,Difficulty Level,Maximum Mark,Option A,Option B,Option C,Option D,Option E,Option F,Option G,Option H,Correct Answer,Explanation
+YOUR_COURSE_CODE,YOUR_TOPIC_CODE,Which number is even?,SingleChoice,Easy,1,3,4,5,7,,,,,B,4 is divisible by 2.
+YOUR_COURSE_CODE,YOUR_TOPIC_CODE,Select all even numbers.,MultipleResponse,Moderate,2,2,3,4,5,,,,,"A,C","2 and 4 are divisible by 2."

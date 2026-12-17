@@ -1,0 +1,36 @@
+/* Scoped to the candidate and question directories, leaving other pages intact. */
+.candidates-page, .questions-page { display:flex; flex-direction:column; gap:24px; }
+.candidates-page .candidates-hero, .questions-page .questions-hero { display:flex; align-items:center; justify-content:space-between; gap:24px; margin:0; }
+.candidates-hero > div:first-child, .questions-hero > div:first-child { min-width:0; }
+.candidates-page .candidates-hero h1, .questions-page .questions-hero h1 { margin:8px 0; font-size:30px; line-height:1.25; }
+.candidates-page .candidates-hero p, .questions-page .questions-hero p { margin:0; max-width:720px; color:#526982; font-size:15px; line-height:1.6; }
+.candidate-header-actions, .question-header-actions { display:flex; flex-wrap:wrap; align-items:center; justify-content:flex-end; gap:10px; flex-shrink:0; }
+.candidates-page > .admin-stats-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
+.questions-page > .admin-stats-grid { grid-template-columns:repeat(4,minmax(0,1fr)); }
+.candidates-page > .admin-stats-grid, .questions-page > .admin-stats-grid { display:grid; gap:16px; margin:0; }
+.candidates-page > .admin-section-card, .questions-page > .admin-section-card { margin:0; min-width:0; }
+.candidates-page .admin-section-heading, .questions-page .admin-section-heading { padding:20px 22px; }
+.candidates-page .admin-section-heading h2, .questions-page .admin-section-heading h2 { margin:6px 0 0; font-size:20px; }
+.candidates-page .session-table-wrap, .questions-page .session-table-wrap { overflow-x:auto; }
+.candidates-page .candidate-table { min-width:1040px; }
+.questions-page .question-table { min-width:950px; }
+.candidates-page .candidate-table td, .questions-page .question-table td { padding:16px; vertical-align:middle; }
+.candidates-page .candidate-table th, .questions-page .question-table th { padding:14px 16px; white-space:nowrap; }
+.candidates-page .candidate-cell { display:flex; align-items:center; gap:12px; min-width:210px; }
+.candidates-page .candidate-cell strong, .questions-page .question-text-cell strong { font-family:inherit; font-size:15px; line-height:1.5; font-weight:600; }
+.candidates-page .candidate-cell .table-subtext, .questions-page .question-text-cell .table-subtext { display:block; margin-top:4px; }
+.candidates-page .candidate-avatar { flex-shrink:0; }
+.candidates-page .candidate-eligibility-action { display:grid; grid-template-columns:auto minmax(140px,1fr) auto; align-items:center; gap:8px; }
+.candidates-page .candidate-eligibility-action select, .questions-page .question-filters select { font:inherit; font-size:15px; color:#27435e; background:#fff; border:1px solid #cbd8e6; border-radius:8px; padding:9px 32px 9px 12px; min-height:42px; }
+.questions-page .question-filters { display:flex; flex-wrap:wrap; gap:12px; align-items:center; padding:16px 22px; background:#f8fafc; border-top:1px solid #e5ebf2; border-bottom:1px solid #e5ebf2; }
+.questions-page .question-filters select { min-width:200px; }
+.questions-page .question-actions { display:flex; gap:8px; flex-wrap:wrap; }
+.questions-page .table-action-button, .candidates-page .candidate-eligibility-action .small-action-button { font-family:inherit; font-size:14px; font-weight:600; min-height:40px; padding:8px 12px; border:1px solid #c7d8eb; border-radius:8px; background:#f2f7fd; color:#205486; cursor:pointer; white-space:nowrap; }
+.questions-page .table-action-button.danger { background:#fff3f1; border-color:#efc8c2; color:#a63c30; }
+.questions-page .table-action-button.approve { background:#ecf8f0; border-color:#b7ddc5; color:#246c42; }
+.questions-page .text-button { border:0; background:transparent; color:#245d93; padding:10px; font:inherit; font-size:14px; text-decoration:underline; cursor:pointer; }
+.candidates-page button:disabled, .questions-page button:disabled { opacity:.5; cursor:not-allowed; }
+.candidates-page select:focus-visible, .questions-page select:focus-visible, .candidates-page button:focus-visible, .questions-page button:focus-visible { outline:3px solid #88b9ef; outline-offset:2px; }
+@media(max-width:1200px) { .candidates-page .candidates-hero, .questions-page .questions-hero { align-items:flex-start; flex-direction:column; gap:16px; } .candidate-header-actions, .question-header-actions { justify-content:flex-start; } }
+@media(max-width:700px) { .candidates-page > .admin-stats-grid, .questions-page > .admin-stats-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } .candidates-page .candidates-hero h1, .questions-page .questions-hero h1 { font-size:26px; } .questions-page .question-filters select { width:100%; } }
+@media(max-width:440px) { .candidates-page > .admin-stats-grid, .questions-page > .admin-stats-grid { grid-template-columns:1fr; } }

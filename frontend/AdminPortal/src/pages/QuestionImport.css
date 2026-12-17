@@ -1,0 +1,16 @@
+.modal-card.question-import-modal { width:min(960px, calc(100vw - 40px)); max-width:960px; padding:24px; box-sizing:border-box; max-height:90vh; overflow-y:auto; }
+.question-import-modal .modal-heading { padding:0 0 18px; margin:0 0 18px; align-items:flex-start; }
+.question-import-modal .modal-heading h2 { margin:6px 0 0; }
+.question-import-modal .candidate-password-note { margin:0 0 18px; padding:14px 16px; font-size:15px; line-height:1.6; }
+.question-import-modal .question-import-template { padding:20px; margin-bottom:20px; background:#f8fafc; border:1px solid #dce5ef; border-radius:12px; }
+.question-import-modal .question-template-heading { display:flex; justify-content:space-between; align-items:center; gap:16px; margin-bottom:14px; }
+.question-import-modal h3 { font-size:18px; margin:0 0 6px; }
+.question-import-modal p { margin:8px 0; line-height:1.6; }
+.question-import-modal .question-sample-download { display:inline-flex; align-items:center; justify-content:center; padding:11px 16px; background:#174d80; color:white; border-radius:8px; font-size:15px; font-weight:600; text-decoration:none; white-space:nowrap; }
+.question-import-modal .question-sample-download:focus-visible { outline:3px solid #e8b334; outline-offset:3px; }
+.question-import-modal .import-column-list { display:flex; flex-wrap:wrap; gap:8px; margin:12px 0; }
+.question-import-modal .import-column-list span { padding:5px 10px; background:white; border:1px solid #cbd9e8; border-radius:6px; font-size:14px; color:#254b70; }
+.question-import-modal .table-subtext { color:#52657c; }
+.question-import-modal input[type=file] { padding:12px; width:100%; box-sizing:border-box; background:#f8fafc; }
+.question-import-modal .question-import-result { margin-top:20px; }
+@media(max-width:600px) { .modal-card.question-import-modal { width:calc(100vw - 24px); padding:16px; } .question-import-modal .question-template-heading { align-items:stretch; flex-direction:column; } .question-import-modal .question-import-template { padding:14px; } }
