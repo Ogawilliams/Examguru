@@ -32,5 +32,35 @@ services:
       Admin__InitialPassword: ${ADMIN_INITIAL_PASSWORD}
     ports:
       - "8080:8080"
+  admin-portal:
+    build:
+      context: ../frontend/AdminPortal
+      dockerfile: Dockerfile
+    container_name: examguru-admin-portal
+    restart: unless-stopped
+    depends_on:
+      - api
+    ports:
+      - "8081:80"
+  candidate-portal:
+    build:
+      context: ../frontend/CandidatePortal
+      dockerfile: Dockerfile
+    container_name: examguru-candidate-portal
+    restart: unless-stopped
+    depends_on:
+      - api
+    ports:
+      - "8082:80"
+  examiner-portal:
+    build:
+      context: ../frontend/ExaminerPortal
+      dockerfile: Dockerfile
+    container_name: examguru-examiner-portal
+    restart: unless-stopped
+    depends_on:
+      - api
+    ports:
+      - "8083:80"
 volumes:
   examguru_database:

@@ -24,18 +24,21 @@ ExamGuru is an active prototype for CBT and CA-OSCE administration. Review [Supe
 - React administrator interface scaffold
 - Docker Compose deployment for PostgreSQL and API
 
-## Run locally with Docker
+## Start with one click on Windows
 
-1. Install Docker Desktop and start it.
-2. Copy `deployment/.env.example` to `deployment/.env` and replace both placeholder secrets with unique values.
-3. From the `deployment` directory, run `docker compose up --build`.
-4. The API is available at `http://localhost:8080`. Swagger is enabled only in Development and LoadTest environments.
+1. Install and start Docker Desktop.
+2. Double-click `Start-ExamGuru.bat`.
+3. On first start, save the generated administrator password shown in the launcher window.
 
-The API requires a PostgreSQL connection string and JWT issuer, audience, signing key, and an initial administrator password (`Admin__InitialPassword`). The first startup creates the `admin` account using that password; change it after first login. Never commit `.env` or production secrets. For direct local API runs, use .NET user secrets or environment variables.
+The launcher creates private local settings, builds and starts PostgreSQL, the API, and all three portals, then opens them in your browser. Admin: `http://localhost:8081`, Candidate: `http://localhost:8082`, Examiner: `http://localhost:8083`. To stop the stack, double-click `Stop-ExamGuru.bat`. Your exam data remains in a Docker volume when you stop the app.
+
+The API health endpoint is `http://localhost:8080/health/live`. Swagger is enabled only in Development and LoadTest environments.
+
+The first startup creates the `admin` account using the generated password; change it after first login. Never share or commit `deployment/.env` or production secrets. For direct local API runs, use .NET user secrets or environment variables.
 
 ## Frontend portals
 
-The active portals are in `frontend/AdminPortal`, `frontend/CandidatePortal`, and `frontend/ExaminerPortal`. Install Node.js, then run `npm ci` and `npm run dev` in a portal directory. Vite proxies currently expect the API at `http://localhost:5000` for local development.
+For development without Docker, the active portals are in `frontend/AdminPortal`, `frontend/CandidatePortal`, and `frontend/ExaminerPortal`. Install Node.js, then run `npm ci` and `npm run dev` in a portal directory. Vite proxies currently expect the API at `http://localhost:5000` for local development.
 
 ## Build and validation
 
